@@ -153,12 +153,6 @@
 			<scope>provided</scope>
 		</dependency>
 		<dependency>
-			<groupId>svarog-printer</groupId>
-			<artifactId>svarog-printer</artifactId>
-			<version>0.0.7-SNAPSHOT</version>
-			<scope>provided</scope>
-		</dependency>
-		<dependency>
 			<groupId>org.peruntech</groupId>
 			<artifactId>svarog-spatial</artifactId>
 			<version>[4.0.0-SNAPSHOT,5)</version>

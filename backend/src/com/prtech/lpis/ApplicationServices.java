@@ -1832,7 +1832,7 @@ public class ApplicationServices {
 		try (SvReader svr = new SvReader(sessionId)) {
 			String printParam = SvConf.getParam("print.jrxml_path");
 			Properties rb = setReportProperties(reportName, printParam, objectId, svr);
-			com.prtech.svarog.printer.GeneratePrint2.executeReport(rb, reportName, fileType, bstr, svr.dbGetConn());
+			com.prtech.reports.GeneratePrint.executeReport(rb, reportName, fileType, bstr, svr.dbGetConn());
 			shouldGenerate = true;
 		} catch (Exception e) {
 			return com.prtech.perun.services.ws.Util.handleException(e, new ResponseHandler(),
