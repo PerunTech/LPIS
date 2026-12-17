@@ -21,8 +21,8 @@ const manifestNear = (dir) => {
   }
 };
 
-// A sibling checkout wins over node_modules: perun-core's lazy chunks are only
-// built there, never published. It is also the fallback when nothing is installed.
+// Served as separate scripts, as in a deployment, not bundled in. A sibling checkout wins over
+// the install, so a rebuild next door shows up on reload.
 const vendorBundle = (name, from, sibling) => {
   const local = sibling && path.resolve(root, '..', sibling);
 

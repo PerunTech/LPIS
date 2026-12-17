@@ -24,16 +24,16 @@
         "file-saver": "^2.0.5",
         "jszip": "^3.10.1",
         "nanoid": "^5.1.16",
-        "perun-core": "git+https://git@gitlab.prtech.mk/svarog4/perun-core#semver:^4.5.8-rc.2",
+        "perun-core": "^4.5.8",
         "shpjs": "^6.1.0",
-        "spatial": "git+https://git@gitlab.prtech.mk/svarog4/svarog-spatial#semver:^4.2.2-rc.1"
+        "spatial": "npm:svarog-spatial@^4.2.2"
     },
     "engines": {
         "node": ">=22.12.0"
     },
     "devDependencies": {
         "oxlint": "^1.86.0",
-        "vite": "^8.3.5"
+        "vite": "^8.3.8"
     },
     "author": "Perun Tech",
     "license": "ISC"
